@@ -1,9 +1,11 @@
-Usaremos el ejmplo de piwik
+El proceso de instalación de módulos está cubierto en [esta página](https://www.drupal.org/documentation/install/modules-themes/modules-7), sin embargo, dado que usamos un perfil de instalación con features, el proceso es un poco más complejo, y consta de los pasos siguientes:
 
 1. Instalar el módulo
 1. Configurar el módulo
 1. (Opcional) Configurar permisos del módulo
 1. Exportar la configuración del módulo al código
+
+A continuación se explican los pasos a seguir, usando como ejemplo la instalación del módulo [piwik](https://www.drupal.org/project/piwik)
 
 ## Instalar el módulo 
 
@@ -46,4 +48,29 @@ Dado que todos los cambios que hemos hecho solo se almacenan en la base de datos
 1. Tengamos una copia versionada a través de git
 1. Podamos replicar la instalación en otros entornos (por ejemplo en local) sin tener que hacer ninguna configuración adicional.
 
-Para ello deberemos utilizar el módulo features accediendo a la URL `<midominio>/admin/structure/features`
+Para ello deberemos utilizar el módulo features accediendo a la URL `<midominio>/admin/structure/features`. 
+En esa página se muestra un listado de features disponibles. Las features son mini-módulos que contienen configuraciones y dependencias para fines muy concretos (ver [info sobre features](https://www.drupal.org/node/580026) y leer acerca de la arquitectura de features utilizada en cadáveres inmobiliarios -página por crear).
+
+En el caso de piwik editaremos la feature `Cadáveres inmobiliarios' core` que contiene las dependencias y configuraciones generales de todo el sitio o las que no sirven para un fin muy específico.
+
+![](features-core-screenshot.png)
+
+En la pantalla que muestra la captura anterior seleccionaremos todas aquellas configuraciones y dependencias que queramos exportar. Podemos usar el buscador escribiendo `piwik` para ver toda la información exportable que podemos exportar. Para el caso concreto deberemos seleccionar lo siguiente (se muestran en la pantalla):
+
+* Dependencias: piwik
+* Permisos
+* Strongarm (esto son variables con configuraciones)
+
+Una vez marcadas las casillas correspondientes deberemos descargar el código correspondiente con uno de estos métodos:
+
+1. haciendo click en el botón "Descargar y descomprimir el archivo descargado en la carpeta `docroot/profiles/c_inmobiliarios/modules/features/general/` (habrá que sobreescribir la feature existente previamente, lo cual no es problema porque está versionado con git)
+1. haciendo click en el botón "Generar features" que está dentro de la pestaña "opciones avanzadas". Al hacer click allí se descomprimirán los archivos necesarios en la carpeta adecuada (suponiendo que nuestro usuario de apache tenga permisos de escritura en dicha carpeta)
+
+## Crear un pull request
+
+Una vez realizados los pasos deberemos subir los nuevos archivos con los módulos y configuraciones (via features) al repositorio. Para ello deberemos hacer lo siguiente:
+
+1. crear una nueva rama en el repositorio de git `git checkout -b <nombre_rama>`
+1. crear cuantos commits sean necesarios `git commit -a -m "<mensaje>"` (al principio puede ser recomendable usar por lo dos commits: uno para el módulo en sí (lo que hemos hecho en el paso 1) y otro para las features)
+1. subir los commits a la nueva rama: `git push origin <nombre_rama>`
+1. crear una pull request desde github contra la rama `master` (de esta manera nos aseguramos de no introducir ningún error, ya que exige supervisión manual para hacer el merge.
