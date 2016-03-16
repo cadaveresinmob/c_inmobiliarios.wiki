@@ -70,7 +70,7 @@ Una vez marcadas las casillas correspondientes deberemos descargar el código co
 
 Una vez realizados los pasos deberemos subir los nuevos archivos con los módulos y configuraciones (via features) al repositorio. Para ello deberemos hacer lo siguiente:
 
-1. crear una nueva rama en el repositorio de git `git checkout -b <nombre_rama>`
-1. crear cuantos commits sean necesarios `git commit -a -m "<mensaje>"` (al principio puede ser recomendable usar por lo dos commits: uno para el módulo en sí (lo que hemos hecho en el paso 1) y otro para las features)
+1. crear una nueva rama en el repositorio de git `git checkout -b <nombre_rama>`. Como criterio usaremos el patrón `##_nombre`, donde `##` es el número de la issue a la que nos referimos y `nombre` puede ser cualquier explicación. En nuestro ejemplo podríamos llamarla `24_piwik`, ya que la [issue #24](https://github.com/cadaveresinmob/c_inmobiliarios/issues/24) es la que hace referencia a la necesidad de instalar un sistema de estadísticas.
+1. crear cuantos commits sean necesarios `git commit -a -m "<mensaje>"` (al principio puede ser recomendable usar por lo dos commits: uno para el módulo en sí (lo que hemos hecho en el paso 1) y otro para las features). Por lo general, siempre que nos refiramos a una issue, los nombres de los commits deberían seguir el patrón `Task #<issue> - <mensaje>.` De esta forma la issue mostrará los commits, y el commit enlazará a la issue.
 1. subir los commits a la nueva rama: `git push origin <nombre_rama>`
 1. crear una pull request desde github contra la rama `master` (de esta manera nos aseguramos de no introducir ningún error, ya que exige supervisión manual para hacer el merge.
