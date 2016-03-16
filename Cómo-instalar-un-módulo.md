@@ -53,7 +53,7 @@ En esa página se muestra un listado de features disponibles. Las features son m
 
 En el caso de piwik editaremos la feature `Cadáveres inmobiliarios' core` que contiene las dependencias y configuraciones generales de todo el sitio o las que no sirven para un fin muy específico.
 
-![](features-core-screenshot.png)
+![](img/features-core-screenshot.png)
 
 En la pantalla que muestra la captura anterior seleccionaremos todas aquellas configuraciones y dependencias que queramos exportar. Podemos usar el buscador escribiendo `piwik` para ver toda la información exportable que podemos exportar. Para el caso concreto deberemos seleccionar lo siguiente (se muestran en la pantalla):
 
