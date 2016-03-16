@@ -4,6 +4,7 @@ El proceso de instalación de módulos está cubierto en [esta página](https://
 1. Configurar el módulo
 1. (Opcional) Configurar permisos del módulo
 1. Exportar la configuración del módulo al código
+1. Crear pull request
 
 A continuación se explican los pasos a seguir, usando como ejemplo la instalación del módulo [piwik](https://www.drupal.org/project/piwik)
 
