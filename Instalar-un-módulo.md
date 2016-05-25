@@ -16,7 +16,7 @@ A continuación se explican los pasos a seguir, usando como ejemplo la instalaci
  1. Todos los módulos se descargan de la página drupal.org, concretamente desde https://www.drupal.org/project/project_module (en el caso de ejemplo sería https://www.drupal.org/project/piwik)
  1. Asegurarse que se descarga una versión estable compatible con la versión de drupal utilizada (en nuestro caso usamos drupal 7, por lo que habrá que fijarse que las versiones descargadas sean siempre `7.x-`)
  1. Es posible que algunos módulos necesiten alguna dependencia (en ese caso se indica en la página de descripción del módulo). Si es el caso, habrá que repetir el proceso para los módulos dependientes.
-1. Descomprimir el módulo en la carpeta `docroot/profiles/c_inmobiliarios/modules/contrib`
+1. Descomprimir el módulo en la carpeta `docroot/profiles/c_inmobiliarios/modules/contrib/<carpeta-nombre-módulo>` (en el caso de piwik quedaría en `docroot/profiles/c_inmobiliarios/modules/contrib/piwik`
 1. Acceder a la interfaz de administración de módulos en el path `<dominio>/admin/modules` (es necesario estar logeado y tener permisos para ello)
 1. Buscar el módulo y habilitarlo
 
