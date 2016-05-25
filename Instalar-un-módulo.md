@@ -1,4 +1,4 @@
-El proceso de instalación de módulos está cubierto en [esta página](https://www.drupal.org/documentation/install/modules-themes/modules-7), sin embargo, dado que usamos un perfil de instalación con features, el proceso es un poco más complejo, y consta de los pasos siguientes:
+El proceso de instalación de módulos está cubierto en [esta página de drupal.org](https://www.drupal.org/documentation/install/modules-themes/modules-7), sin embargo, dado que usamos un perfil de instalación con features, el proceso es un poco más complejo, y consta de los pasos siguientes:
 
 1. Instalar el módulo
 1. Configurar el módulo
@@ -27,7 +27,7 @@ En caso de tener instalado drush, podemos ejecutar estos pasos con estos dos com
 * `drush dl <módulo> --destination=profiles/c_inmobiliarios/modules/contrib`
 * `drush en <módulo>`
 
-Con el primer comando descargamos la versión estable compatible con la versión de drupal del módulo deseado y lo colocamos en la carpeta de destino deseada. Con el segundo, lo habilitamos (y en caso de tener dependencias las descargará y activará).
+Con el primer comando descargamos la versión estable compatible con la versión de drupal del módulo deseado y lo colocamos en la carpeta de destino deseada. Con el segundo, lo habilitamos (y en caso de tener dependencias las descargará y activará, -aunque por defecto pondrá los archivos en `sites/all/modules` que no es exactamente donde queremos ponerlos).
 
 ## Configurar el módulo
 
