@@ -1,0 +1,17 @@
+Esta página quiere ser la referencia para aclarar las dudas que puedan resultar al completar y editar la base de datos.
+
+Como referencia tenemos en mente [la wiki de OpenStreetMap](http://wiki.openstreetmap.org/wiki/Main_Page) que define todas las cosas mapeadas. De momento tendremos todos los conceptos y duads en esta única página por operatividad.
+
+# Taxonomías
+
+## Tipología de Asentamiento
+
++ **DEN - Desarrollo ligado a espacios naturales**. Los atractores y prestigiadores son oportunidades de ocio existentes en espacios naturales como playas, montañas o vistas singulares. 
++ **DEO - Desarrollo ligado a instalaciones de ocio**. Polaridades en las que los atractores y prestigiadores son equipamientos de ocio a construir, como golf, parques temáticos o neo-balnearios.
++ **NEU - Nueva entidad urbana**. Operaciones urbanas de nueva implantación, alejadas de equipamientos básicos existentes.
++ **NOE - Nuevo desarrollo urbano**. Grandes urbanos mayoritariamente residenciales, planeados en contigüidad con áreas urbanas existentes y equipadas.
++ **TEA - Terciario aislado**. Nuevas zonas de terciario vinculadas únicamente a infraestructuras de transporte.
++ **TIA - Infraestructuras de impacto territorial**. De transporte, cultura, sanitarias, etc. de transporte
++ **ZIA - Zona industrial aislada**. Nuevas zonas industriales vinculadas únicamente a infraestrucutras de transporte.
++ **TEP - Terciario vinculado a población**. Nuevas zonas de terciario ligadas a núcleos de población existentes.
++ **ZIP - Zona industrial vinculada a población**. Nuevas zonas industriales ligadas a núcleos de población existentes.
