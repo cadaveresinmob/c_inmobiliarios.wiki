@@ -6,6 +6,8 @@ Como referencia tenemos en mente [la wiki de OpenStreetMap](http://wiki.openstre
 
 ## Tipología de Asentamiento
 
+Esta clasificación corresponde con la tipología del cadáver en relacion a la posición con el entorno.
+
 + **DEN - Desarrollo ligado a espacios naturales**. Los atractores y prestigiadores son oportunidades de ocio existentes en espacios naturales como playas, montañas o vistas singulares. 
 + **DEO - Desarrollo ligado a instalaciones de ocio**. Polaridades en las que los atractores y prestigiadores son equipamientos de ocio a construir, como golf, parques temáticos o neo-balnearios.
 + **NEU - Nueva entidad urbana**. Operaciones urbanas de nueva implantación, alejadas de equipamientos básicos existentes.
