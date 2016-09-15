@@ -4,6 +4,17 @@ Como referencia tenemos en mente [la wiki de OpenStreetMap](http://wiki.openstre
 
 # Taxonomías
 
+## Categoría del cadáver inmobiliario
+
+En un inicio teníamos dos "status" según el nivel de información que tuviera cada proyecto: 
+
++ **Desenterrado** para los cadáveres que solo contuvieran una localización y/o nombre y no hayan sido confirmados por un editor; 
++ **Adoptado** para aquellos donde los usuarios hubieran aportado más información. 
+
+Este campo dejará de estar activo progresivamente una vez hayamos completado el traslado a la nueva web.
+
+La idea de poder filtrar los cadáveres por desenterrados tenía sentido para poder diferenciar la información de confirmada de la que no lo está.
+
 ## Tipología de Asentamiento
 
 Esta clasificación corresponde con la tipología del cadáver en relacion a la posición con el entorno.
