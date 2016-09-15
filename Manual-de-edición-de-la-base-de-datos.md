@@ -11,7 +11,7 @@ En un inicio teníamos dos "status" según el nivel de información que tuviera 
 + **Desenterrado** para los cadáveres que solo contuvieran una localización y/o nombre y no hayan sido confirmados por un editor; 
 + **Adoptado** para aquellos donde los usuarios hubieran aportado más información. 
 
-Este campo dejará de estar activo progresivamente una vez hayamos completado el traslado a la nueva web.
+Esta debate cómo va a utilizarse este campo en el futuro, hay dudas sobre si se entiende o no para los nuevos usuarios.
 
 La idea de poder filtrar los cadáveres por desenterrados tenía sentido para poder diferenciar la información de confirmada de la que no lo está.
 
