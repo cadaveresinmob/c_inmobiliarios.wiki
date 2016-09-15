@@ -33,7 +33,7 @@ Esta clasificación corresponde con la tipología del cadáver en relacion a la 
 
 Nombre del/de los colectivos o fuente de donde has escogido el cadáver para adoptar. Separar por comas. 
 
-+ ¿Se indican aquí fuentes periodísticas? ¿administrativas? ¿blogs...?
++ ¿Se indican aquí fuentes periodísticas? ¿administrativas? ¿blogs...? https://github.com/cadaveresinmob/c_inmobiliarios/issues/62
 
 ## Familia adoptiva 
 Campo usado inicialmente para clasificar quién aportaba la información, esto es, quién "adoptaba" ese cadáver. 
