@@ -6,7 +6,7 @@ Esta es la wiki de Cadáveres Inmobiliarios para el uso de la nueva web. Desde e
 
 ## Creación y edición de contenido
 
-[Manual para la base de datos](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/Manual-de-edici%C3%B3n-de-la-base-de-datos).
+[Manual de edición de la base de datos](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/Manual-de-edici%C3%B3n-de-la-base-de-datos).
 
 [Cómo se edita y crea un cadáver inmobiliario](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/C%C3%B3mo-se-edita-y-crea-un-cad%C3%A1ver-inmobiliario).
 
