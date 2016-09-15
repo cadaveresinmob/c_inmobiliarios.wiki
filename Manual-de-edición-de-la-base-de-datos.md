@@ -29,6 +29,12 @@ Esta clasificación corresponde con la tipología del cadáver en relacion a la 
 + **TEP - Terciario vinculado a población**. Nuevas zonas de terciario ligadas a núcleos de población existentes.
 + **ZIP - Zona industrial vinculada a población**. Nuevas zonas industriales ligadas a núcleos de población existentes.
 
+## Fuente (de información)
+
+Nombre del/de los colectivos o fuente de donde has escogido el cadáver para adoptar. Separar por comas. 
+
++ ¿Se indican aquí fuentes periodísticas? ¿administrativas? ¿blogs...?
+
 ## Familia adoptiva 
 Campo usado inicialmente para clasificar quién aportaba la información, esto es, quién "adoptaba" ese cadáver. 
 Desde que estamos en este nuevo sistema wiki, se podrá seguir quien aportada información. Un mismo cadáver tendrá múltiples adoptadores.
