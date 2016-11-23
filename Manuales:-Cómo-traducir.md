@@ -9,7 +9,7 @@ Por el momento únicamente hemos habilitado los idiomas inglés y español.
 
 Cualquier usuario que tenga conocimientos del idioma y ganas para hacerlo. No es necesario tener ningún conocimiento de programación
 
-## Proceso resumido de traducción usando la iterfaz web.
+## Proceso resumido de traducción usando la interfaz web.
 
 1. Crear una cuenta en new.cadaveresinmobiliarios.org (o bien instalar en local una instalación limpia)
 1. Solicitar permiso a los administradores del sitio para que te asignemos el rol de traductor (puedes mandar un email a `info 'arroba' cadaveresinmobiliarios.org` hasta que no hayamos resuelto el [problema con el formulario de contacto](https://github.com/cadaveresinmob/c_inmobiliarios/issues/28))
