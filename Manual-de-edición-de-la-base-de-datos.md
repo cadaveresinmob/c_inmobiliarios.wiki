@@ -38,3 +38,6 @@ Nombre del/de los colectivos o fuente de donde has escogido el cadáver para ado
 ## Familia adoptiva 
 Campo usado inicialmente para clasificar quién aportaba la información, esto es, quién "adoptaba" ese cadáver. 
 Desde que estamos en este nuevo sistema wiki, se podrá seguir quien aportada información. Un mismo cadáver tendrá múltiples adoptadores.
+
+# Propiedades Físicas
+Los datos de este apartado correspoden a los del estado actual del cadáver, es decir en su estado de abandono. Por lo tanto las unidades y superficie contruida son las que se realizaron y NO aquello que estaba previsto. Las fuentes de información a utilizar pueden ser: verificaciones in situ, imágenes actuales o documentos donde se detalle el estado del cadáver (información de ayuntamientos, prensa) 
