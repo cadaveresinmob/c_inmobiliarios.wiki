@@ -18,6 +18,6 @@ Esta es la wiki de Cadáveres Inmobiliarios para el uso de la nueva web. Desde e
 
 [API Cadáveres Inmobiliarios](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/Manuales:-API-Cad%C3%A1veres-inmobiliarios).
 
-[Cómo instalar un módulo de drupal](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/Instalar-un-m%C3%B3dulo).
+[Cómo instalar un módulo de drupal](https://github.com/cadaveresinmob/c_inmobiliarios/wiki/Manuales:-Instalar-un-m%C3%B3dulo).
 
 
